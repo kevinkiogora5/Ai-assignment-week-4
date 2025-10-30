@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+joblib
+tensorflow     # if needed elsewhere
+streamlit      # optional (for demo)
+selenium
+beautifulsoup4
+textblob
+spacy
+aif360         # optional, may require conda for installs

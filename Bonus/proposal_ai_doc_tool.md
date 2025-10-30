@@ -1,0 +1,1 @@
+Short proposal: “Automated Contextual Documentation Generator” — uses code analysis, tests, and runtime traces to generate function-level and module-level docs and update changelogs automatically. Include architecture, workflow, impact, and ethical notes.
